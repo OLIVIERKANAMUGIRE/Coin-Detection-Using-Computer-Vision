@@ -96,10 +96,4 @@ coins = estim_coins(measurement, bias, dark, flat);
 * Archaeological artifact analysis
 * Educational demos for computer vision
 
----
 
-## 📝 Notes
-
-This implementation assumes the presence of helper functions for calibration, detection, feature extraction, and classification.
-
-If you want, I can add examples, images, diagrams, or installation instructions.
